@@ -1,0 +1,225 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+position:relative;
+overflow:hidden;
+}
+
+.hero-img{
+width:100%;
+height:100%;
+object-fit:cover;
+position:absolute;
+top:0;
+left:0;
+transform:scale(1.1);
+transition:1s;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(0px);
+transition:1s;
+}
+
+.navbar{
+position:fixed;
+top:20px;
+left:50%;
+transform:translateX(-50%);
+width:90%;
+padding:18px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:999;
+}
+
+.glass{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.1);
+border-radius:20px;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+letter-spacing:3px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+}
+
+.hero-content{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+z-index:5;
+}
+
+.hero-content h1{
+font-size:80px;
+margin-bottom:15px;
+}
+
+.hero-content p{
+font-size:20px;
+opacity:.8;
+}
+
+button{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:white;
+cursor:pointer;
+font-weight:600;
+transition:.4s;
+}
+
+button:hover{
+transform:translateY(-5px);
+}
+
+.about,
+.services,
+.gallery,
+.contact{
+padding:120px 10%;
+}
+
+.glass-card{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.1);
+padding:40px;
+border-radius:25px;
+}
+
+.about{
+display:flex;
+justify-content:center;
+}
+
+.about .glass-card{
+max-width:800px;
+text-align:center;
+}
+
+.services h2,
+.gallery h2{
+text-align:center;
+margin-bottom:50px;
+font-size:42px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-12px);
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.gallery-grid img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+transition:.5s;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.05);
+}
+
+.contact{
+display:flex;
+justify-content:center;
+}
+
+.contact-card{
+text-align:center;
+max-width:600px;
+}
+
+.blur-active .hero-img{
+transform:scale(1);
+filter:blur(8px);
+}
+
+.blur-active .overlay{
+backdrop-filter:blur(10px);
+}
+/* Existing CSS above */
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:42px;
+}
+
+.hero-content p{
+font-size:16px;
+padding:0 20px;
+}
+
+.navbar{
+padding:15px 20px;
+}
+
+nav{
+display:none;
+}
+
+.services h2,
+.gallery h2{
+font-size:32px;
+}
+
+.about,
+.services,
+.gallery,
+.contact{
+padding:80px 20px;
+}
+
+.gallery-grid{
+grid-template-columns:1fr;
+}
+
+}
